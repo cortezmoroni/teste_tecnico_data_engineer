@@ -1,0 +1,20 @@
+﻿{
+    "rdbms":  {
+                  "POSTGRESQL":  {
+                                     "password":  "",
+                                     "pluginName":  "PostgreSQL",
+                                     "username":  "postgres",
+                                     "sshTunnelEnabled":  false,
+                                     "hostname":  "localhost",
+                                     "accessType":  0,
+                                     "pluginId":  "POSTGRESQL",
+                                     "databaseName":  "northwind_dw",
+                                     "port":  "55432",
+                                     "attributes":  {
+
+                                                    }
+                                 }
+              },
+    "name":  "postgres_destino",
+    "virtualPath":  ""
+}

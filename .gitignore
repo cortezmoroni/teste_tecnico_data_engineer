@@ -1,0 +1,13 @@
+.venv/
+logs/
+target/
+dbt_packages/
+_pycache_/
+.env
+.env.*
+!.env.example
+profiles.yml
+hop/metadata/rdbms/postgres_destino.json
+hop/metadata/rdbms/postgres_origem.json
+hop/bronze_customers.hpl
+hop/workflow_bronze.hwf

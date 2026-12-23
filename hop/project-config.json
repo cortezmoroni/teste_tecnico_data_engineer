@@ -1,0 +1,15 @@
+{
+  "description" : "Pipeline de Engenharia de dados - Northwind",
+  "company" : "Arruda Data Consulting",
+  "department" : "Data Engineering",
+  "version" : "1.0.0",
+  "metadataBaseFolder" : "${PROJECT_HOME}/metadata",
+  "unitTestsBasePath" : "${PROJECT_HOME}",
+  "dataSetsCsvFolder" : "${PROJECT_HOME}/datasets",
+  "enforcingExecutionInHome" : true,
+  "autoExportMetadataFilename" : "metadata.json",
+  "parentProjectName" : "default",
+  "config" : {
+    "variables" : [ ]
+  }
+}
